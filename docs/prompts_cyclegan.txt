@@ -1,0 +1,16 @@
+1) Help me design a CycleGAN for face↔sketch with 128×128 images.
+2) Write clean PyTorch Generator and PatchGAN Discriminator for CycleGAN.
+3) Suggest fast data transforms for small VRAM and stable training.
+4) What loss weights for cycle and identity are good starting points?
+5) Explain how to set valid/fake label map sizes for PatchGAN at 128.
+6) Provide a minimal training loop with mixed precision (optional).
+7) Show how to save and resume checkpoints each epoch.
+8) How to test both directions with a few images and visualize grids?
+9) Convert one face image to sketch with the trained generator in code.
+10) Convert one sketch image to face and save the output as PNG.
+11) Detect if an input looks like a sketch vs a face (simple heuristic).
+12) Build a Flask endpoint to accept an image and return converted result.
+13) Create a basic HTML page to upload or capture webcam and call API.
+14) How to load my checkpoint file and set eval mode correctly?
+15) Suggest debugging tips if outputs are too blurry or desaturated.
+

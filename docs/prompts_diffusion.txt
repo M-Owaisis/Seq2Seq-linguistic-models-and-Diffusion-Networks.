@@ -1,0 +1,16 @@
+1) Summarize DDPM vs DDIM and when to prefer each sampler.
+2) Provide PyTorch code to define a UNet for 64–128 px diffusion.
+3) What beta schedule works well for fast convergence on small data?
+4) Show a clean training loop with EMA weights for diffusion models.
+5) How to log and visualize denoising steps during sampling?
+6) Implement classifier-free guidance in the sampling function.
+7) Tips to reduce VRAM: gradient checkpointing and bf16/amp usage.
+8) Save training checkpoints and best-EMA weights; how to restore.
+9) Provide a function to generate N samples with fixed seed grid.
+10) How to export final samples and a simple FID-style evaluation.
+11) Add a CLI to sample images: python sample.py --num 16 --seed 42.
+12) Troubleshooting: mode collapse, over-smoothing, or speckle noise.
+13) Convert notebook code into a tidy module structure.
+14) How many steps to use for decent samples under 2s on CPU?
+15) Securely expose sampling via a Flask endpoint returning base64 PNG.
+

@@ -1,0 +1,16 @@
+1) Outline a simple Transformer for English↔Urdu translation in PyTorch.
+2) Recommend tokenization strategy and handling of Urdu script.
+3) Create training/eval loops with label smoothing and teacher forcing.
+4) Suggest reasonable hyperparameters for a small dataset baseline.
+5) Show how to compute BLEU and save best checkpoint by BLEU.
+6) Provide inference code: greedy decoding and beam search (beam=4).
+7) How to add shared BPE vocab and tie input/output embeddings.
+8) Tips for handling punctuation, casing, and numerals between languages.
+9) Export a minimal Flask API: /translate with src_text and src_lang.
+10) Add batching to inference for faster throughput on CPU.
+11) Detect language automatically if src_lang is not given (heuristics).
+12) How to pre- and post-process RTL scripts like Urdu correctly.
+13) Evaluate over a test file and write predictions to disk.
+14) Optimize inference: quantization or fp16 on GPU.
+15) Troubleshoot common errors: token mismatch, OOV, length bias.
+
