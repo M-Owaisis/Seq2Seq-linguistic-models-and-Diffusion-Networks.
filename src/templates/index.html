@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CycleGAN Face ↔ Sketch Demo</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script defer src="/static/app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  </style>
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Real-time CycleGAN demo for Face ↔ Sketch conversion." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="data:," />
+  <meta http-equiv="Cross-Origin-Opener-Policy" content="same-origin"> 
+  <meta http-equiv="Cross-Origin-Embedder-Policy" content="require-corp">
+  <meta http-equiv="Cross-Origin-Resource-Policy" content="same-origin">
+  <meta http-equiv="Referrer-Policy" content="no-referrer" />
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=()" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+  <meta http-equiv="Cache-Control" content="no-store" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+</head>
+<body>
+  <div class="container">
+    <h1>CycleGAN Face ↔ Sketch</h1>
+    <p class="subtitle">Upload an image or use your camera. The app auto-detects whether the input is a sketch or a real face and converts accordingly.</p>
+
+    <div class="input-row">
+      <div class="card">
+        <h2>Upload</h2>
+        <input id="fileInput" type="file" accept="image/*" />
+        <button id="uploadBtn" disabled>Convert</button>
+      </div>
+      <div class="card">
+        <h2>Live Camera</h2>
+        <video id="video" autoplay playsinline></video>
+        <div class="row">
+          <button id="cameraStart">Start</button>
+          <button id="cameraCapture" disabled>Capture & Convert</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results">
+      <div class="panel">
+        <h3>Input</h3>
+        <img id="inputPreview" alt="Input preview" />
+      </div>
+      <div class="panel">
+        <h3>Output (<span id="targetDomain">—</span>)</h3>
+        <img id="outputPreview" alt="Output preview" />
+      </div>
+    </div>
+
+    <p id="status"></p>
+  </div>
+
+  <canvas id="canvas" style="display:none"></canvas>
+</body>
+</html>
+
+
